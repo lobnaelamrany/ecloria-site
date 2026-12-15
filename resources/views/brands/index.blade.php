@@ -5,7 +5,7 @@
 @section('content')
 <div class="container py-5">
     <div class="section-title">
-        <h2>{{ __('messages.brands') }}</h2>
+        <h2>{{ __('messages.brands') }}</h2>FF
     </div>
 
     <div class="row g-4">
