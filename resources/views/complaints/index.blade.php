@@ -23,7 +23,7 @@
                             <small class="text-muted">{{ $c->created_at->format('d/m/Y H:i') }}</small>
                         </div>
                         <span class="badge {{ $c->status === 'resolved' || $c->status === 'closed' ? 'bg-success' : 'bg-warning text-dark' }}">
-                            {{ ucfirst($c->status) }}
+                            {{ __('messages.complaint_status_' . $c->status) }}
                         </span>
                     </div>
                     <div class="order-body">
