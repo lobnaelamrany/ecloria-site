@@ -39,7 +39,6 @@
 
             <h1 class="mt-2 mb-3">{{ $product->name }}</h1>
 
-            {{-- السعر مع الخصم --}}
             @php $discount = $product->active_discount; @endphp
             @if($discount)
                 <div class="d-flex align-items-center gap-3 mb-3">
@@ -89,7 +88,7 @@
 
             {{-- Meta --}}
             <div class="mt-4 pt-4 border-top">
-                <small class="text-muted d-block">SKU: {{ $product->sku }}</small>
+                <small class="text-muted d-block">{{ __('messages.sku') }}: {{ $product->sku }}</small>
                 @if($product->category)
                     <small class="text-muted d-block">{{ __('messages.categories') }}: {{ $product->category->name }}</small>
                 @endif
@@ -105,7 +104,7 @@
         @forelse($product->reviews->where('is_visible', true) as $review)
             <div class="border-bottom py-3">
                 <div class="d-flex justify-content-between">
-                    <strong>{{ $review->user->full_name ?? 'Client' }}</strong>
+                    <strong>{{ $review->user->full_name ?? __('messages.customer') }}</strong>
                     <span class="text-warning">
                         @for($i = 1; $i <= 5; $i++)
                             <i class="bi bi-star{{ $i <= $review->rating ? '-fill' : '' }}"></i>
