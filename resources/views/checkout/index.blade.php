@@ -40,13 +40,13 @@
                         <input class="form-check-input" type="radio" name="delivery_method" id="delivery" value="delivery" {{ old('delivery_method', 'delivery') === 'delivery' ? 'checked' : '' }}>
                         <label class="form-check-label" for="delivery">
                             <strong>{{ __('messages.home_delivery') }}</strong> — {{ number_format($shippingFee, 2) }} DH
-                            <small class="text-muted d-block">{{ __('messages.free_shipping') }} {{ number_format($freeThreshold, 2) }} DH</small>
+                            <small class="text-muted d-block">{{ __('messages.free_shipping_from') }} {{ number_format($freeThreshold, 2) }} DH</small>
                         </label>
                     </div>
                     <div class="form-check">
                         <input class="form-check-input" type="radio" name="delivery_method" id="store_pickup" value="store_pickup" {{ old('delivery_method') === 'store_pickup' ? 'checked' : '' }}>
                         <label class="form-check-label" for="store_pickup">
-                            <strong>{{ __('messages.store_pickup') }}</strong> — {{ __('messages.free_shipping') }}
+                            <strong>{{ __('messages.store_pickup') }}</strong> — {{ __('messages.free') }}
                         </label>
                     </div>
                 </div>
@@ -65,7 +65,7 @@
                         </div>
                         <div class="col-12">
                             <label class="form-label">{{ __('messages.address') }} *</label>
-                            <input type="text" name="shipping_address" class="form-control" value="{{ old('shipping_address') }}" placeholder="Rue, numéro, quartier...">
+                            <input type="text" name="shipping_address" class="form-control" value="{{ old('shipping_address') }}" placeholder="{{ __('messages.address_placeholder') }}">
                         </div>
                     </div>
                 </div>
@@ -122,7 +122,7 @@
                                 </div>
                                 <div class="flex-grow-1">
                                     <div class="small fw-medium">{{ $item->product->name }}</div>
-                                    <div class="text-muted" style="font-size: 0.8rem;">Qté: {{ $item->quantity }}</div>
+                                    <div class="text-muted" style="font-size: 0.8rem;">{{ __('messages.qty') }}: {{ $item->quantity }}</div>
                                 </div>
                                 <div class="small fw-bold">{{ number_format($item->product->price * $item->quantity, 2) }} DH</div>
                             </div>
