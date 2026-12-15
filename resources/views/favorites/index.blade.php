@@ -3,7 +3,7 @@
 @section('title', __('messages.my_favorites') . ' — ÉCLORIA')
 
 @section('content')
-<div class="container py-5">
+<div class="container py-5">F
     <div class="section-title">
         <h2>{{ __('messages.my_favorites') }}</h2>
     </div>
