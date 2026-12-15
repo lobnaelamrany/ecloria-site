@@ -38,7 +38,7 @@
                     <div class="mb-3">
                         <label class="form-label small">{{ __('messages.brands') }}</label>
                         <select name="brand" class="form-select form-select-sm">
-                            <option value="">{{ __('messages.all_categories') }}</option>
+                            <option value="">{{ __('messages.all_brands') }}</option>
                             @foreach($brands as $brand)
                                 <option value="{{ $brand->slug }}" {{ request('brand') === $brand->slug ? 'selected' : '' }}>
                                     {{ $brand->name }}
@@ -83,7 +83,6 @@
                                 <div class="card-ecloria">
                                     <div class="card-img-wrapper position-relative">
                                         <img src="{{ $product->image_url }}" alt="{{ $product->name }}">
-                                        {{-- شارة التخفيض --}}
                                         @if($discount = $product->active_discount)
                                             <span class="badge-ecloria-promo position-absolute" style="top: 10px; left: 10px; z-index: 2;">
                                                 -{{ $discount->promotion->discount_type === 'percentage' ? $discount->promotion->discount_value . '%' : number_format($discount->promotion->discount_value, 0) . ' DH' }}
@@ -98,7 +97,6 @@
                                         @endif
                                         <div class="card-title">{{ $product->name }}</div>
 
-                                        {{-- السعر مع الخصم --}}
                                         @if($discount)
                                             <div class="d-flex align-items-center gap-2">
                                                 <div class="card-price">{{ number_format($discount->final_price, 2) }} DH</div>
