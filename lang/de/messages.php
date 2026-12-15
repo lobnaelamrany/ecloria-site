@@ -270,4 +270,12 @@ return [
     'clients' => 'Kunden',
     'employees' => 'Mitarbeiter',
     'complaints' => 'Beschwerden',
+    // ===== Forgot Password =====
+'forgot_password' => 'Passwort vergessen',
+'forgot_password_subtitle' => 'Geben Sie Ihre E-Mail ein, um einen Link zum Zurücksetzen zu erhalten.',
+'send_reset_link' => 'Link senden',
+'back_to_login' => 'Zurück zur Anmeldung',
+'reset_password' => 'Passwort zurücksetzen',
+'reset_password_subtitle' => 'Geben Sie Ihr neues Passwort ein.',
+'reset_password_btn' => 'Zurücksetzen',
 ];
