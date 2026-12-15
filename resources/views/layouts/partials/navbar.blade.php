@@ -27,7 +27,7 @@
                     <a class="nav-link {{ request()->routeIs('brands.*') ? 'active' : '' }}" href="{{ route('brands.index') }}">{{ __('messages.brands') }}</a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link {{ request()->routeIs('contact') ? 'active' : '' }}" href="{{ route('contact') }}">Contact</a>
+                    <a class="nav-link {{ request()->routeIs('contact') ? 'active' : '' }}" href="{{ route('contact') }}">{{ __('messages.contact') }}</a>
                 </li>
             </ul>
 
@@ -36,7 +36,7 @@
                 {{-- Language Switcher --}}
                 <li class="nav-item dropdown-custom">
                     <details>
-                        <summary class="nav-link icon-link" title="Language">
+                        <summary class="nav-link icon-link" title="{{ __('messages.language') }}">
                             <i class="bi bi-globe"></i>
                         </summary>
                         <div class="dropdown-menu-custom">
@@ -50,7 +50,7 @@
                 {{-- Recherche (Live Search) --}}
                 <li class="nav-item dropdown-custom">
                     <details id="searchDetails">
-                        <summary class="nav-link icon-link" title="Recherche">
+                        <summary class="nav-link icon-link" title="{{ __('messages.search') }}">
                             <i class="bi bi-search"></i>
                         </summary>
                         <div class="dropdown-menu-custom p-3" style="min-width: 350px;">
@@ -66,7 +66,7 @@
                 </li>
 
                 <li class="nav-item">
-                    <a class="nav-link icon-link" href="{{ route('favorites.index') }}" title="Favoris">
+                    <a class="nav-link icon-link" href="{{ route('favorites.index') }}" title="{{ __('messages.favorites') }}">
                         <i class="bi bi-heart"></i>
                         @auth
                             @php $favCount = auth()->user()->favorites()->count(); @endphp
@@ -77,7 +77,7 @@
                     </a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link icon-link" href="{{ route('cart.index') }}" title="Panier">
+                    <a class="nav-link icon-link" href="{{ route('cart.index') }}" title="{{ __('messages.cart') }}">
                         <i class="bi bi-bag"></i>
                         <span class="cart-count">
                             @auth
@@ -101,19 +101,16 @@
                                 </div>
                                 <hr class="dropdown-divider">
 
-                                {{-- Dashboard: غير للأدمن و الموظف --}}
                                 @if(auth()->user()->isAdmin() || auth()->user()->isEmployee())
                                     <a class="dropdown-item-custom" href="{{ route('admin.dashboard') }}">
                                         <i class="bi bi-speedometer2 me-2"></i> {{ __('messages.dashboard') }}
                                     </a>
                                 @endif
 
-                                {{-- Mon profil: للجميع --}}
                                 <a class="dropdown-item-custom" href="{{ route('profile.edit') }}">
                                     <i class="bi bi-person me-2"></i> {{ __('messages.my_profile') }}
                                 </a>
 
-                                {{-- Mes commandes + Mes réclamations: غير للعميل --}}
                                 @if(auth()->user()->isClient())
                                     <a class="dropdown-item-custom" href="{{ route('orders.index') }}">
                                         <i class="bi bi-bag-check me-2"></i> {{ __('messages.my_orders') }}
@@ -172,7 +169,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 .then(res => res.json())
                 .then(data => {
                     if (data.length === 0) {
-                        searchResults.innerHTML = '<p class="text-muted small p-2">Aucun résultat.</p>';
+                        searchResults.innerHTML = '<p class="text-muted small p-2">{{ __('messages.no_results') }}</p>';
                         return;
                     }
                     searchResults.innerHTML = data.map(product => `
