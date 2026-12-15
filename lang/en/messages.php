@@ -102,4 +102,12 @@ return [
     'footer_faq' => 'FAQ',
     'footer_follow' => 'Follow us',
     'footer_rights' => 'All rights reserved.',
+    // Login Page
+    'login_title' => 'Welcome back',
+    'login_subtitle' => 'Sign in to your account',
+    'email' => 'Email address',
+    'password' => 'Password',
+    'remember_me' => 'Remember me',
+    'no_account' => "Don't have an account?",
+    'create_account' => 'Create an account',
 ];
