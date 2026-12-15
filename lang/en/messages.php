@@ -270,4 +270,12 @@ return [
     'clients' => 'Clients',
     'employees' => 'Employees',
     'complaints' => 'Complaints',
+    // ===== Forgot Password =====
+'forgot_password' => 'Forgot Password',
+'forgot_password_subtitle' => 'Enter your email to receive a reset link.',
+'send_reset_link' => 'Send Reset Link',
+'back_to_login' => 'Back to Login',
+'reset_password' => 'Reset Password',
+'reset_password_subtitle' => 'Enter your new password.',
+'reset_password_btn' => 'Reset Password',
 ];
