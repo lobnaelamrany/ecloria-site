@@ -6,6 +6,10 @@
     <h2 class="auth-title">{{ __('messages.login_title') }}</h2>
     <p class="auth-subtitle">{{ __('messages.login_subtitle') }}</p>
 
+    @if(session('status'))
+        <div class="alert alert-success">{{ session('status') }}</div>
+    @endif
+
     <form method="POST" action="{{ route('login') }}">
         @csrf
 
@@ -37,6 +41,13 @@
             @error('password')
                 <div class="invalid-feedback">{{ $message }}</div>
             @enderror
+        </div>
+
+        {{-- Forgot password link --}}
+        <div class="mb-4 text-end">
+            <a href="{{ route('password.request') }}" class="text-muted small">
+                {{ __('messages.forgot_password') }}
+            </a>
         </div>
 
         {{-- Remember me --}}
