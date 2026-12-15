@@ -1,5 +1,7 @@
 <?php
+
 return [
+    // ===== Navigation =====
     'home' => 'Startseite',
     'shop' => 'Shop',
     'categories' => 'Kategorien',
@@ -15,7 +17,15 @@ return [
     'my_complaints' => 'Meine Beschwerden',
     'my_profile' => 'Mein Profil',
     'dashboard' => 'Dashboard',
+    'contact' => 'Kontakt',
+    'language' => 'Sprache',
+    'admin' => 'Admin',
+    'toggle_sidebar' => 'Seitenleiste umschalten',
 
+    // ===== Home Page =====
+    'home_title' => 'Beauty & Pflege',
+    'beauty_and_care' => 'Beauty & Pflege',
+    'meta_description' => 'ÉCLORIA — Ihr Kosmetikgeschäft in Marokko. Skincare, Makeup, Haarpflege und Körperpflege.',
     'hero_title' => 'Enthüllen Sie Ihren natürlichen Glanz',
     'hero_subtitle' => 'Entdecken Sie unsere sorgfältig ausgewählte Kosmetikkollektion.',
     'discover_products' => 'Entdecken Sie unsere Produkte',
@@ -24,11 +34,15 @@ return [
     'best_sellers' => 'Unsere Bestseller',
     'promo_banner_title' => 'Bis zu -30% auf Hautpflege',
     'promo_banner_text' => 'Entdecken Sie unsere exklusiven Angebote.',
-    // Products Page
+    'no_categories' => 'Keine Kategorien verfügbar.',
+    'no_products_available' => 'Derzeit keine Produkte verfügbar.',
+
+    // ===== Products Page =====
     'our_products' => 'Unsere Produkte',
     'filters' => 'Filter',
     'search_placeholder' => 'Produktname...',
     'all_categories' => 'Alle',
+    'all_brands' => 'Alle Marken',
     'sort_by' => 'Sortieren nach',
     'newest' => 'Neuheiten',
     'price_asc' => 'Preis aufsteigend',
@@ -44,9 +58,12 @@ return [
     'reviews' => 'Kundenbewertungen',
     'related_products' => 'Das könnte Ihnen auch gefallen',
     'no_reviews' => 'Noch keine Bewertungen.',
+    'sku' => 'SKU',
+    'customer' => 'Kunde',
+    'no_results' => 'Keine Ergebnisse.',
+    'qty' => 'Menge',
 
-    // Orders Page
-    'my_orders' => 'Meine Bestellungen',
+    // ===== Orders Page =====
     'no_orders' => 'Noch keine Bestellungen',
     'discover_products_btn' => 'Entdecken Sie unsere Produkte',
     'order_details' => 'Details ansehen',
@@ -62,13 +79,48 @@ return [
     'discount' => 'Rabatt',
     'shipping' => 'Versand',
     'total' => 'Gesamt',
+    'others' => 'weitere',
+    'your_review' => 'Ihre Bewertung...',
+    'rate' => 'Bewerten',
+    'already_rated' => 'Bereits bewertet',
+    'confirm_cancel_order' => 'Diese Bestellung stornieren?',
+    'note' => 'Notiz',
+    'order' => 'Bestellung',
 
-    // Favorites Page
+    // ===== Order Statuses =====
+    'status_pending' => 'Ausstehend',
+    'status_confirmed' => 'Bestätigt',
+    'status_preparing' => 'In Vorbereitung',
+    'status_ready' => 'Bereit',
+    'status_out_for_delivery' => 'In Zustellung',
+    'status_delivered' => 'Geliefert',
+    'status_collected' => 'Abgeholt',
+    'status_cancelled' => 'Storniert',
+
+    // ===== Payment Statuses =====
+    'payment_status_pending' => 'Ausstehend',
+    'payment_status_paid' => 'Bezahlt',
+    'payment_status_partially_refunded' => 'Teilweise erstattet',
+    'payment_status_refunded' => 'Erstattet',
+
+    // ===== Delivery & Payment =====
+    'delivery' => 'Lieferung',
+    'delivery_method' => 'Liefermethode',
+    'home_delivery' => 'Hauslieferung',
+    'store_pickup' => 'Abholung im Geschäft',
+    'payment' => 'Zahlung',
+    'payment_method' => 'Zahlungsmethode',
+    'cash_on_delivery' => 'Nachnahme',
+    'payment_at_store' => 'Zahlung im Geschäft',
+    'pay_on_reception' => 'Barzahlung bei Erhalt',
+    'pay_at_store' => 'Direkt im Geschäft bezahlen',
+
+    // ===== Favorites Page =====
     'my_favorites' => 'Meine Favoriten',
     'no_favorites' => 'Noch keine Favoriten',
     'add_favorites_hint' => 'Fügen Sie Ihre Lieblingsprodukte zu Ihren Favoriten hinzu.',
 
-    // Cart Page
+    // ===== Cart Page =====
     'my_cart' => 'Mein Warenkorb',
     'empty_cart' => 'Ihr Warenkorb ist leer',
     'empty_cart_hint' => 'Entdecken Sie unsere Produkte.',
@@ -79,17 +131,97 @@ return [
     'checkout_note' => 'Die Zahlung erfolgt bei Lieferung oder im Geschäft.',
     'update' => 'Aktualisieren',
     'remove' => 'Entfernen',
-    'my_complaints' => 'Meine Beschwerden',
+
+    // ===== Checkout Page =====
+    'checkout_title' => 'Zur Kasse',
+    'personal_info' => 'Persönliche Informationen',
+    'full_name' => 'Vollständiger Name',
+    'phone' => 'Telefon',
+    'phone_optional' => 'Telefon (optional)',
+    'free_shipping_from' => 'Kostenloser Versand ab',
+    'free' => 'Kostenlos',
+    'shipping_address' => 'Lieferadresse',
+    'city' => 'Stadt',
+    'postal_code' => 'Postleitzahl',
+    'address' => 'Adresse',
+    'address_placeholder' => 'Straße, Nummer, Bezirk...',
+    'note_optional' => 'Notiz (optional)',
+    'special_instructions' => 'Besondere Anweisungen...',
+    'your_order' => 'Ihre Bestellung',
+    'confirm_order' => 'Bestellung bestätigen',
+    'back_to_cart' => 'Zurück zum Warenkorb',
+
+    // ===== Order Success =====
+    'order_confirmed' => 'Bestellung bestätigt',
+    'thank_you_order' => 'Vielen Dank für Ihre Bestellung!',
+    'order_recorded' => 'Ihre Bestellung wurde erfolgreich registriert.',
+    'at' => 'um',
+    'ordered_items' => 'Bestellte Artikel',
+    'back_to_home' => 'Zurück zur Startseite',
+
+    // ===== Complaints =====
     'new_complaint' => 'Neue Beschwerde',
     'subject' => 'Betreff',
     'message' => 'Nachricht',
     'send' => 'Senden',
     'no_complaints' => 'Keine Beschwerden.',
     'cancel' => 'Abbrechen',
-    // Complaints
-    'my_complaints' => 'Meine Beschwerden',
-    'new_complaint' => 'Neue Beschwerde',
-    'no_complaints' => 'Keine Beschwerden.',
+    'complaint_status_open' => 'Offen',
+    'complaint_status_in_progress' => 'In Bearbeitung',
+    'complaint_status_resolved' => 'Gelöst',
+    'complaint_status_closed' => 'Geschlossen',
+
+    // ===== Profile =====
+    'profile_title' => 'Mein Profil',
+    'change_password' => 'Passwort ändern',
+    'current_password' => 'Aktuelles Passwort',
+    'new_password' => 'Neues Passwort',
+    'confirm_password' => 'Passwort bestätigen',
+    'save' => 'Speichern',
+    'my_addresses' => 'Meine Adressen',
+    'default' => 'Standard',
+    'delete' => 'Löschen',
+    'add_address' => 'Adresse hinzufügen',
+    'address_title' => 'Adresstitel',
+    'address_title_placeholder' => 'Zuhause...',
+    'neighborhood' => 'Viertel',
+    'confirm_delete_address' => 'Diese Adresse löschen?',
+    'no_addresses' => 'Keine Adressen gespeichert.',
+
+    // ===== Returns =====
+    'new_return' => 'Neue Rücksendung',
+    'return_request' => 'Rücksendeanfrage',
+    'return_reason' => 'Rücksendegrund',
+    'items_to_return' => 'Zurückzusendende Artikel',
+    'purchased' => 'Gekauft',
+    'quantity_to_return' => 'Zurückzusendende Menge',
+    'condition' => 'Zustand',
+    'condition_unopened' => 'Ungeöffnet (wiederverkaufbar)',
+    'condition_opened' => 'Geöffnet',
+    'condition_damaged' => 'Beschädigt',
+    'condition_other' => 'Andere',
+    'send_request' => 'Anfrage senden',
+    'no_returns' => 'Keine Rücksendungen',
+    'no_returns_hint' => 'Sie haben noch keine Rücksendung angefordert.',
+    'view_my_orders' => 'Meine Bestellungen anzeigen',
+    'reason' => 'Grund',
+    'items' => 'Artikel',
+    'total_refund' => 'Gesamterstattung',
+    'return_status_pending' => 'Ausstehend',
+    'return_status_approved' => 'Genehmigt',
+    'return_status_rejected' => 'Abgelehnt',
+    'return_status_received' => 'Erhalten',
+    'return_status_refunded' => 'Erstattet',
+    'return_status_cancelled' => 'Storniert',
+
+    // ===== Contact Page =====
+    'contact_us' => 'Kontaktieren Sie uns',
+    'our_contact_details' => 'Unsere Kontaktdaten',
+    'working_hours' => 'Mo - Sa: 9 - 19 Uhr',
+    'follow_us' => 'Folgen Sie uns',
+    'send_message' => 'Nachricht senden',
+
+    // ===== Footer =====
     'footer_desc' => 'Ihr Kosmetikgeschäft in Marokko. Hautpflege, Make-up, Haarpflege und Körperpflege.',
     'footer_shop' => 'Shop',
     'footer_new' => 'Neuheiten',
@@ -102,12 +234,40 @@ return [
     'footer_faq' => 'FAQ',
     'footer_follow' => 'Folgen Sie uns',
     'footer_rights' => 'Alle Rechte vorbehalten.',
-    // Login Page
+    'newsletter' => 'Newsletter',
+    'newsletter_desc' => 'Melden Sie sich an, um unsere exklusiven Angebote zu erhalten.',
+    'your_email' => 'Ihre E-Mail',
+    'legal_notice' => 'Impressum',
+    'privacy_policy' => 'Datenschutzerklärung',
+
+    // ===== Auth (Login/Register) =====
     'login_title' => 'Willkommen zurück',
     'login_subtitle' => 'Melden Sie sich bei Ihrem Konto an',
+    'register_title' => 'Konto erstellen',
+    'register_subtitle' => 'Treten Sie ÉCLORIA bei und genießen Sie unsere Beauty-Angebote.',
     'email' => 'E-Mail-Adresse',
     'password' => 'Passwort',
     'remember_me' => 'Angemeldet bleiben',
     'no_account' => 'Noch kein Konto?',
     'create_account' => 'Konto erstellen',
+    'already_account' => 'Sie haben bereits ein Konto?',
+    'first_name' => 'Vorname',
+    'last_name' => 'Nachname',
+    'back_to_shop' => 'Zurück zum Shop',
+
+    // ===== Admin Sidebar =====
+    'nav_catalog' => 'Katalog',
+    'nav_sales' => 'Verkäufe',
+    'nav_stock' => 'Lager',
+    'nav_clients_service' => 'Kunden & Service',
+    'products' => 'Produkte',
+    'orders' => 'Bestellungen',
+    'promotions' => 'Aktionen',
+    'returns' => 'Rücksendungen',
+    'lots_and_stock' => 'Chargen & Lager',
+    'suppliers' => 'Lieferanten',
+    'purchases' => 'Einkäufe',
+    'clients' => 'Kunden',
+    'employees' => 'Mitarbeiter',
+    'complaints' => 'Beschwerden',
 ];
