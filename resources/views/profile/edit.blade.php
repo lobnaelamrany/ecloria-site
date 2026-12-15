@@ -82,14 +82,14 @@
                         <p class="small mb-1">{{ $address->full_name }}</p>
                         <p class="small mb-1">{{ $address->phone }}</p>
                         <p class="small mb-1">{{ $address->street_address }}, {{ $address->city }}</p>
-                        <form method="POST" action="{{ route('profile.addresses.destroy', $address) }}" onsubmit="return confirm('Supprimer cette adresse ?');" class="mt-3">
+                        <form method="POST" action="{{ route('profile.addresses.destroy', $address) }}" onsubmit="return confirm('{{ __('messages.confirm_delete_address') }}');" class="mt-3">
                             @csrf @method('DELETE')
                             <button type="submit" class="btn btn-sm btn-outline-danger">{{ __('messages.delete') }}</button>
                         </form>
                     </div>
                 </div>
             @empty
-                <p class="text-muted">Aucune adresse enregistrée.</p>
+                <p class="text-muted">{{ __('messages.no_addresses') }}</p>
             @endforelse
         </div>
 
@@ -100,7 +100,7 @@
                 <div class="row g-2">
                     <div class="col-md-3">
                         <label class="form-label">{{ __('messages.address_title') }} *</label>
-                        <input type="text" name="title" class="form-control" placeholder="Maison..." required>
+                        <input type="text" name="title" class="form-control" placeholder="{{ __('messages.address_title_placeholder') }}" required>
                     </div>
                     <div class="col-md-3">
                         <label class="form-label">{{ __('messages.full_name') }} *</label>
