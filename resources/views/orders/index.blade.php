@@ -35,7 +35,7 @@
                         </div>
                         <div class="text-end">
                             <span class="badge {{ $order->order_status === 'delivered' ? 'bg-success' : ($order->order_status === 'cancelled' ? 'bg-danger' : 'bg-warning text-dark') }}">
-                                {{ ucfirst($order->order_status) }}
+                                {{ __('messages.status_' . $order->order_status) }}
                             </span>
                             <div class="mt-2 fw-bold text-ecloria-rose">{{ number_format($order->total_amount, 2) }} DH</div>
                         </div>
@@ -48,15 +48,15 @@
                                 </div>
                             @endforeach
                             @if($order->items->count() > 3)
-                                <small class="text-muted">+{{ $order->items->count() - 3 }} autre(s)</small>
+                                <small class="text-muted">+{{ $order->items->count() - 3 }} {{ __('messages.others') }}</small>
                             @endif
                         </div>
                         <div class="d-flex justify-content-between align-items-center">
                             <small class="text-muted">
                                 @if($order->delivery_method === 'store_pickup')
-                                    <i class="bi bi-shop"></i> {{ __('messages.order_shipping') }} (Magasin)
+                                    <i class="bi bi-shop"></i> {{ __('messages.delivery') }} ({{ __('messages.store_pickup') }})
                                 @else
-                                    <i class="bi bi-truck"></i> {{ __('messages.order_shipping') }} (Domicile)
+                                    <i class="bi bi-truck"></i> {{ __('messages.delivery') }} ({{ __('messages.home_delivery') }})
                                 @endif
                             </small>
                             <a href="{{ route('orders.show', $order->order_number) }}" class="btn btn-sm btn-ecloria-outline">
