@@ -9,7 +9,7 @@
     </div>
 
     <div class="row g-4">
-        @forelse($categories as $category)
+        @forelse($categories as $category)HHH
             <div class="col-6 col-md-4 col-lg-3">
                 <a href="{{ route('categories.show', $category->slug) }}" class="text-decoration-none">
                     <div class="card-ecloria">
