@@ -273,4 +273,12 @@ return [
     'clients' => 'Clients',
     'employees' => 'Employés',
     'complaints' => 'Réclamations',
+    // ===== Forgot Password =====
+'forgot_password' => 'Mot de passe oublié',
+'forgot_password_subtitle' => 'Entrez votre email pour recevoir un lien de réinitialisation.',
+'send_reset_link' => 'Envoyer le lien',
+'back_to_login' => 'Retour à la connexion',
+'reset_password' => 'Réinitialiser le mot de passe',
+'reset_password_subtitle' => 'Entrez votre nouveau mot de passe.',
+'reset_password_btn' => 'Réinitialiser',
 ];
