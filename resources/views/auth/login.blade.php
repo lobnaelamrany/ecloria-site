@@ -14,7 +14,7 @@
             <label for="email" class="form-label">{{ __('messages.email') }}</label>
             <input type="email"
                    class="form-control @error('email') is-invalid @enderror"
-                   id="email"
+                   id="email"FF
                    name="email"
                    value="{{ old('email') }}"
                    required
