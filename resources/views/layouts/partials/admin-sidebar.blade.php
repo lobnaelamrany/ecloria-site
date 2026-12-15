@@ -10,100 +10,99 @@
         <li class="nav-item">
             <a class="nav-link {{ request()->routeIs('admin.dashboard') ? 'active' : '' }}" href="{{ route('admin.dashboard') }}">
                 <i class="bi bi-speedometer2"></i>
-                <span>Dashboard</span>
+                <span>{{ __('messages.dashboard') }}</span>
             </a>
         </li>
 
-        <div class="nav-section-title">Catalogue</div>
+        <div class="nav-section-title">{{ __('messages.nav_catalog') }}</div>
 
         <li class="nav-item">
             <a class="nav-link {{ request()->routeIs('admin.products.*') ? 'active' : '' }}" href="{{ route('admin.products.index') }}">
                 <i class="bi bi-box-seam"></i>
-                <span>Produits</span>
+                <span>{{ __('messages.products') }}</span>
             </a>
         </li>
 
         <li class="nav-item">
             <a class="nav-link {{ request()->routeIs('admin.categories.*') ? 'active' : '' }}" href="{{ route('admin.categories.index') }}">
                 <i class="bi bi-tags"></i>
-                <span>Catégories</span>
+                <span>{{ __('messages.categories') }}</span>
             </a>
         </li>
 
         <li class="nav-item">
             <a class="nav-link {{ request()->routeIs('admin.brands.*') ? 'active' : '' }}" href="{{ route('admin.brands.index') }}">
                 <i class="bi bi-award"></i>
-                <span>Marques</span>
+                <span>{{ __('messages.brands') }}</span>
             </a>
         </li>
 
-        <div class="nav-section-title">Ventes</div>
+        <div class="nav-section-title">{{ __('messages.nav_sales') }}</div>
 
         <li class="nav-item">
             <a class="nav-link {{ request()->routeIs('admin.orders.*') ? 'active' : '' }}" href="{{ route('admin.orders.index') }}">
                 <i class="bi bi-receipt"></i>
-                <span>Commandes</span>
+                <span>{{ __('messages.orders') }}</span>
             </a>
         </li>
 
         <li class="nav-item">
             <a class="nav-link {{ request()->routeIs('admin.promotions.*') ? 'active' : '' }}" href="{{ route('admin.promotions.index') }}">
                 <i class="bi bi-percent"></i>
-                <span>Promotions</span>
+                <span>{{ __('messages.promotions') }}</span>
             </a>
         </li>
 
         <li class="nav-item">
             <a class="nav-link {{ request()->routeIs('admin.returns.*') ? 'active' : '' }}" href="{{ route('admin.returns.index') }}">
                 <i class="bi bi-arrow-return-left"></i>
-                <span>Retours</span>
+                <span>{{ __('messages.returns') }}</span>
             </a>
         </li>
 
-        <div class="nav-section-title">Stock</div>
+        <div class="nav-section-title">{{ __('messages.nav_stock') }}</div>
 
         <li class="nav-item">
             <a class="nav-link {{ request()->routeIs('admin.stock.*') ? 'active' : '' }}" href="{{ route('admin.stock.index') }}">
                 <i class="bi bi-boxes"></i>
-                <span>Lots & Stock</span>
+                <span>{{ __('messages.lots_and_stock') }}</span>
             </a>
         </li>
 
         <li class="nav-item">
             <a class="nav-link {{ request()->routeIs('admin.suppliers.*') ? 'active' : '' }}" href="{{ route('admin.suppliers.index') }}">
                 <i class="bi bi-truck"></i>
-                <span>Fournisseurs</span>
+                <span>{{ __('messages.suppliers') }}</span>
             </a>
         </li>
 
         <li class="nav-item">
             <a class="nav-link {{ request()->routeIs('admin.purchases.*') ? 'active' : '' }}" href="{{ route('admin.purchases.index') }}">
                 <i class="bi bi-cart-check"></i>
-                <span>Achats</span>
+                <span>{{ __('messages.purchases') }}</span>
             </a>
         </li>
 
-        <div class="nav-section-title">Clients & Service</div>
+        <div class="nav-section-title">{{ __('messages.nav_clients_service') }}</div>
 
         <li class="nav-item">
             <a class="nav-link {{ request()->routeIs('admin.users.clients') ? 'active' : '' }}" href="{{ route('admin.users.clients') }}">
                 <i class="bi bi-people"></i>
-                <span>Clients</span>
+                <span>{{ __('messages.clients') }}</span>
             </a>
         </li>
 
         <li class="nav-item">
             <a class="nav-link {{ request()->routeIs('admin.users.employees.*') ? 'active' : '' }}" href="{{ route('admin.users.employees') }}">
                 <i class="bi bi-person-badge"></i>
-                <span>Employés</span>
+                <span>{{ __('messages.employees') }}</span>
             </a>
         </li>
 
-        {{-- زدنا رابط الشكاوى --}}
         <li class="nav-item">
             <a class="nav-link {{ request()->routeIs('admin.complaints.*') ? 'active' : '' }}" href="{{ route('admin.complaints.index') }}">
                 <i class="bi bi-chat-dots"></i>
-                <span>Réclamations</span>
+                <span>{{ __('messages.complaints') }}</span>
             </a>
         </li>
     </ul>
