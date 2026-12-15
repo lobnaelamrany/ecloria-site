@@ -29,7 +29,7 @@
 
             {{-- Back home --}}
             <a href="{{ route('home') }}" class="back-home">
-                <i class="bi bi-arrow-left me-1"></i> Retour à la boutique
+                <i class="bi bi-arrow-left me-1"></i> {{ __('messages.back_to_shop') }}
             </a>
         </div>
     </div>
