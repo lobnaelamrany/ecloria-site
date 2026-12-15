@@ -35,13 +35,13 @@
 
             {{-- Newsletter --}}
             <div class="col-lg-3 col-md-6">
-                <h5>Newsletter</h5>
+                <h5>{{ __('messages.newsletter') }}</h5>
                 <p style="font-size: 0.9rem; color: var(--ecloria-gray);">
-                    Inscrivez-vous pour recevoir nos offres exclusives.
+                    {{ __('messages.newsletter_desc') }}
                 </p>
                 <form action="#" method="POST" class="d-flex gap-2">
                     @csrf
-                    <input type="email" name="email" class="form-control form-control-sm" placeholder="Votre email" required>
+                    <input type="email" name="email" class="form-control form-control-sm" placeholder="{{ __('messages.your_email') }}" required>
                     <button type="submit" class="btn btn-ecloria-gold btn-sm">
                         <i class="bi bi-send"></i>
                     </button>
@@ -52,9 +52,9 @@
         <div class="footer-bottom text-center mt-4 pt-4 border-top border-secondary">
             © {{ date('Y') }} ÉCLORIA. {{ __('messages.footer_rights') }}
             <span class="mx-2">|</span>
-            <a href="#" class="text-muted" style="font-size: 0.8rem;">Mentions légales</a>
+            <a href="#" class="text-muted" style="font-size: 0.8rem;">{{ __('messages.legal_notice') }}</a>
             <span class="mx-2">|</span>
-            <a href="#" class="text-muted" style="font-size: 0.8rem;">Politique de confidentialité</a>
+            <a href="#" class="text-muted" style="font-size: 0.8rem;">{{ __('messages.privacy_policy') }}</a>
         </div>
     </div>
 </footer>
