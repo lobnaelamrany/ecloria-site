@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'ÉCLORIA — Beauté & Soin')
+@section('title', __('messages.home_title') . ' — ÉCLORIA')
 
 @section('content')
 
@@ -17,7 +17,7 @@
                 </p>
                 <div class="d-flex gap-3">
                     <a href="{{ route('products.index') }}" class="btn btn-ecloria-primary">{{ __('messages.discover_products') }}</a>
-                    <a href="#" class="btn btn-ecloria-outline">{{ __('messages.see_promotions') }}</a>
+                    <a href="{{ route('promotions.index') }}" class="btn btn-ecloria-outline">{{ __('messages.see_promotions') }}</a>
                 </div>
             </div>
             <div class="col-lg-6">
@@ -55,7 +55,7 @@
                     </a>
                 </div>
             @empty
-                <p class="text-center text-muted">Aucune catégorie disponible.</p>
+                <p class="text-center text-muted">{{ __('messages.no_categories') }}</p>
             @endforelse
         </div>
     </div>
@@ -100,7 +100,7 @@
                     </a>
                 </div>
             @empty
-                <p class="text-center text-muted">Aucun produit disponible pour le moment.</p>
+                <p class="text-center text-muted">{{ __('messages.no_products_available') }}</p>
             @endforelse
         </div>
     </div>
@@ -114,7 +114,7 @@
                 <h3 class="mb-2">{{ __('messages.promo_banner_title') }}</h3>
                 <p class="mb-0">{{ __('messages.promo_banner_text') }}</p>
             </div>
-            <a href="#" class="btn btn-ecloria-gold">{{ __('messages.see_promotions') }}</a>
+            <a href="{{ route('promotions.index') }}" class="btn btn-ecloria-gold">{{ __('messages.see_promotions') }}</a>
         </div>
     </div>
 </section>
