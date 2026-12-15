@@ -102,4 +102,12 @@ return [
     'footer_faq' => 'FAQ',
     'footer_follow' => 'Folgen Sie uns',
     'footer_rights' => 'Alle Rechte vorbehalten.',
+    // Login Page
+    'login_title' => 'Willkommen zurück',
+    'login_subtitle' => 'Melden Sie sich bei Ihrem Konto an',
+    'email' => 'E-Mail-Adresse',
+    'password' => 'Passwort',
+    'remember_me' => 'Angemeldet bleiben',
+    'no_account' => 'Noch kein Konto?',
+    'create_account' => 'Konto erstellen',
 ];
