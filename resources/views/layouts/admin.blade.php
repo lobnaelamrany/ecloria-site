@@ -5,8 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="csrf-token" content="{{ csrf_token() }}">
 
-    <title>@yield('title', 'ÉCLORIA — ' . __('messages.beauty_and_care'))</title>
-    <meta name="description" content="@yield('description', __('messages.meta_description'))">
+    <title>@yield('title', __('messages.admin') . ' — ÉCLORIA')</title>
 
     {{-- Google Fonts --}}
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -20,16 +19,21 @@
     @stack('styles')
 </head>
 <body>
-    {{-- Navbar --}}
-    @include('layouts.partials.navbar')
+    <div class="admin-wrapper">
+        {{-- Sidebar --}}
+        @include('layouts.partials.admin-sidebar')
 
-    {{-- Main content --}}
-    <main>
-        @yield('content')
-    </main>
+        {{-- Main area --}}
+        <div class="admin-main" id="adminMain">
+            {{-- Topbar --}}
+            @include('layouts.partials.admin-topbar')
 
-    {{-- Footer --}}
-    @include('layouts.partials.footer')
+            {{-- Content --}}
+            <div class="admin-content">
+                @yield('content')
+            </div>
+        </div>
+    </div>
 
     @stack('scripts')
 </body>
